@@ -9,7 +9,7 @@ These two names look almost the same, but they are not the same text:
 بنک النور
 ```
 
-The second one uses the Persian letter ک (U+06A9) in place of the Arabic ك (U+0643). A person reads the same name, while a computer sees a different one. That makes it useful for fake account names, file names and web addresses. Look-alike checks often focus on Latin and Cyrillic letters, so this one is only about Arabic.
+The second one uses the Persian letter ک (U+06A9) in place of the Arabic ك (U+0643). A person reads the same name, while a computer sees a different one. Attackers can use that trick in fake account names, file names and web addresses. Look-alike checks often focus on Latin and Cyrillic letters, so this one is only about Arabic.
 
 ## Try it
 

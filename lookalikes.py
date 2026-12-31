@@ -128,4 +128,7 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
+    # Windows often defaults to an encoding that has no Arabic letters.
+    for stream in (sys.stdin, sys.stdout):
+        stream.reconfigure(encoding="utf-8")
     sys.exit(main())

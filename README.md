@@ -53,7 +53,7 @@ Arabic letters change shape depending on their place in a word, so a simple list
 - Mixing in Latin or Cyrillic look-alikes is not checked.
 - Domain registries may block some of these letters, so not every imitation can be registered as a web address.
 
-All example names are made up.
+The example names are for illustration only and do not refer to any business.
 
 ## Tests
 
